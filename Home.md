@@ -77,3 +77,12 @@ go: downloading golang.org/x/text v0.0.0-20170915032832-14c0d48ead0c
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/6cfb8fd0-40c5-45ab-8a5c-351e1a273ae7)
 
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/06916db9-91c5-4627-85d4-1f38f87ec82a)
+
+
+
+Create a Go module
+
+PS D:\Downloads\Golang\Greetings> go mod init example.com/greetings
+go: creating new go.mod: module example.com/greetings
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/d94ba3c7-d0e8-4e4e-b3d4-a0fefac92689)
