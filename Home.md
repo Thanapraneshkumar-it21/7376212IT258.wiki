@@ -128,6 +128,12 @@ PS D:\Downloads\Golang\http-server> go run .\main.go
 Server running (port=8080), route: http://localhost:8080/helloworld
 post man
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/a57e7acc-8b04-491e-a05a-36979a092954)
+
+
 o/p browser
+
+
+
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/4dcbf946-56aa-4af4-a3f1-41ef60de9c30)
 
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/28745ba4-3af9-4c3a-a062-8c563feffe0e)
