@@ -86,3 +86,49 @@ PS D:\Downloads\Golang\Greetings> go mod init example.com/greetings
 go: creating new go.mod: module example.com/greetings
 
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/d94ba3c7-d0e8-4e4e-b3d4-a0fefac92689)
+
+
+API
+go mod init http-server
+go mod tidy   
+package main
+
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+
+func main() {
+	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Hello, World!")
+	})
+	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Thanapranesh Kumar")
+	})
+	http.HandleFunc("/regno", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "7376212IT258")
+	})
+	http.HandleFunc("/dept", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "IT")
+	})
+	http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Green")
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}
+}
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/b8509066-b5de-4442-b1bd-679b59b14154)
+
+PS D:\Downloads\Golang\http-server> go run .\main.go
+Server running (port=8080), route: http://localhost:8080/helloworld
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/a57e7acc-8b04-491e-a05a-36979a092954)
+
+
+o/p
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/4dcbf946-56aa-4af4-a3f1-41ef60de9c30)
+
