@@ -1,4 +1,24 @@
 ### Pushing the Go: HTTP-Server Program as Docker image
+Save the ```Dockerfile``` in http-server Directory
+```dockerfile
+# Create build stage based on buster image
+FROM golang:latest AS builder
+# Create working directory under /app
+WORKDIR /app
+# Copy over all go config (go.mod, go.sum etc.)
+COPY go.* ./
+# Install any required modules
+RUN go mod download
+# Copy over Go source code
+COPY *.go ./
+# Run the Go build and output binary under hello_go_http
+RUN go build -o /hello_go_http
+# Make sure to expose the port the HTTP server is using
+EXPOSE 8080
+# Run the app binary when we run the container
+ENTRYPOINT ["/hello_go_http"]
+```
+
 **Execute the following Commands**
 1. Use the Command ```docker build -t 7376212IT258 .``` to create an image.
 
@@ -11,3 +31,35 @@
 - `-t 7376212it258`: This option specifies the image or container tag to be used when running the container.
 
 By running this command, you are starting a Docker container and exposing its application on port 8080 of your host machine. This allows you to access and interact with the containerized application through your web browser or other tools.
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/edbb9ae3-283b-4a31-988e-294416eb23e7)
+
+**Output:**
+
+><br>![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/2f2ef758-e04d-4b41-89bc-c28c9602f68c)
+
+#### Size of the docker image is_ 894 mb _to reduce the size, we changing the code in ```Dockerfile```.
+```Dockerfile
+FROM golang:latest AS builder
+WORKDIR /app
+COPY go.* ./
+RUN go mod download
+COPY *.go ./
+RUN go build -o /hello_go_http
+# Create a new release build stage
+FROM gcr.io/distroless/base-debian10
+# Set the working directory to the root directory path
+WORKDIR /
+# Copy over the binary built from the previous stage
+COPY --from=builder /hello_go_http /hello_go_http
+EXPOSE 8080
+ENTRYPOINT ["/hello_go_http"]
+```
+Build the image ```docker build -t 7376212it258-multistage .```
+Check the images size Difference ```docker images```
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/72cddd58-b5d1-473a-bc72-f01ce515085f)
+
+---
+### Pushing the Docker image into Docker Hub
+
