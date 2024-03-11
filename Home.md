@@ -1,138 +1,69 @@
-# 19CB0XH - BUILDING MICROSERVICES USING GO
-Install VS code and add Go Extension
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/80af2a92-b120-4ac7-9d8e-a9350ca42040)
-Install Go LAng
-check go version
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/541f6975-32a4-48aa-bea1-895e4ff5007d)
-Install PostMan
-Create Account in Postman
-![Screenshot 2024-03-10 093754](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/2134bcc9-b475-4947-8689-2e1f0101412c)
-Install Docker Desktop and Create account in Docker Hub
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/b0f4cdf5-9b38-4765-a033-6d2d73b65f49)
-Sign in Docker Hub
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/f6fa48c6-b03b-4590-bb18-338ae5cc797d)
+# Tools Used:
+* VS Code
+* Go
+* Postman
+* Docker
+* Github
 
-__________________________________________________________________________________________________________________________________________________________
+***
 
-Hello.go
-package  main
-import "fmt"
-func main(){
-	fmt.Println("Hello World");
-}
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/daa0166e-3779-4753-8d3f-7f18c1933620)
+### VS Code Installation <img width="20" height="20" src="https://img.icons8.com/color/24/visual-studio-code-2019.png" alt="visual-studio-code-2019"/>
+1. Visit the official [Visual Studio code website](https://code.visualstudio.com/download).
+2. Download the installer for your operating system.
+3. Run the installer and follow the on-screen instructions.
 
-PS D:\Downloads\Golang> go run hello.go  
-Hello World
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/5a426793-9b02-4e85-be83-22b370dd7f69)
+***
+### Go Installation <img width="32" height="32" src="https://go.dev/images/go-logo-white.svg" alt="visual-studio-code-2019"/>
 
+1. Go to the official [Golang website](golang.org).
+2. Click on the "Downloads" tab.
+3. Choose the appropriate installer for your operating system (Windows, macOS, or Linux).
+4. Run the installer and follow the on-screen instructions.
+5. Once the installation is complete, open a terminal or command prompt and type `go version` to verify the installation.
 
-To create an Artifact (file.exe)
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/c7aaf665-42fd-4d17-9f11-2a5eb90aa4ca)
-o/p : hello world
+![Screenshot 2024-03-10 093259](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/a9316252-723f-494b-9ee7-0a020b073a48)
 
-if the hello.go is edited we have to build again to See the o/p of new code
-package  main
-import "fmt"
-func main(){
-	fmt.Println("Thanapranesh Kumar ");
-}
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/0028056f-33e8-4e55-886e-a687b6f3d65f)
-o/p:
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/258aba23-86cd-4427-a4bc-b9598abfcbc1)
-PS D:\Downloads\Golang> go build hello.go
-PS D:\Downloads\Golang> .\hello.exe      
-Thanapranesh Kumar
+***
 
-Call code in an external package
-
-package main
-
-import (
-	"fmt"
-
-	"rsc.io/quote"
-)
-
-func main() {
-	fmt.Println("Thanapranesh Kumar ")
-	fmt.Println(quote.Go())
-}
-
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/86b5a198-1a36-4863-8206-d1e5d9bf8180)
-
- PS D:\Downloads\Golang> go run hello.go
-Thanapranesh Kumar 
-Don't communicate by sharing memory, share memory by communicating.
-PS D:\Downloads\Golang> go mod init hello
-go: D:\Downloads\Golang\go.mod already exists
-PS D:\Downloads\Golang> go mod tidy
-go: finding module for package rsc.io/quote
-go: downloading rsc.io/quote v1.5.2
-go: found rsc.io/quote in rsc.io/quote v1.5.2
-go: downloading rsc.io/sampler v1.3.0
-go: downloading golang.org/x/text v0.0.0-20170915032832-14c0d48ead0c
-
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/6cfb8fd0-40c5-45ab-8a5c-351e1a273ae7)
-
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/06916db9-91c5-4627-85d4-1f38f87ec82a)
+### Postman Installation <img width="20" height="20" src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg" />
 
 
+1. Go to the official [Postman website](postman.com).
+2. Click on the "Download" button.
+3. Choose the appropriate installer for your operating system (Windows, macOS, or Linux).
+4. Run the installer and follow the on-screen instructions.
+5. Once the installation is completed, Create account in Postman Software
 
-Create a Go module
+#### To create a new account in Postman :
+1. Open the Postman application on computer.
+2. Click on the "Sign Up" button located in the top-right corner of the screen.
+3. Fill in the required information, such as your email address and password.
+4. Click on the "Sign Up" button to create a Postman account.
 
-PS D:\Downloads\Golang\Greetings> go mod init example.com/greetings
-go: creating new go.mod: module example.com/greetings
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/54b0f1ae-0827-4d19-b39f-80eefaffa332)
 
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/d94ba3c7-d0e8-4e4e-b3d4-a0fefac92689)
+---
 
-
-API
-go mod init http-server
-go mod tidy   
-package main
-
-import (
-	"fmt"
-	"log"
-	"net/http"
-)
-
-func main() {
-	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "Hello, World!")
-	})
-	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "Thanapranesh Kumar")
-	})
-	http.HandleFunc("/regno", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "7376212IT258")
-	})
-	http.HandleFunc("/dept", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "IT")
-	})
-	http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "Green")
-	})
-
-	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
-	if err := http.ListenAndServe(":8080", nil); err != nil {
-		log.Fatal(err)
-	}
-}
-
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/b8509066-b5de-4442-b1bd-679b59b14154)
-
-PS D:\Downloads\Golang\http-server> go run .\main.go
-Server running (port=8080), route: http://localhost:8080/helloworld
-post man
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/a57e7acc-8b04-491e-a05a-36979a092954)
+### Docker Desktop Installation <img width="24" height="24" src="https://img.icons8.com/color/48/docker.png" alt="docker"/>
 
 
-o/p browser
+1. Go to the official [Docker website](docker.com).
+2. Click on the "Get Docker" button.
+3. Choose the appropriate installer for your operating system (Windows, macOS, or Linux).
+4. Run the installer and follow the on-screen instructions.
+5. Once the installation is complete, Create a Docker account.
 
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/982efd17-5496-47ae-aea2-ce2cf3d319a2)
 
+#### To create a Docker Hub account, follow these steps:
 
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/4dcbf946-56aa-4af4-a3f1-41ef60de9c30)
+1. Go to the [Docker Hub website](hub.docker.com).
+2. Click on the "Sign Up" button.
+3. Fill in the required information, such as your email address, username, and password.
+4. Complete the re-CAPTCHA verification.
+5. Click on the "Sign Up" button to create Docker Hub account.
+6. It may be asked to verify your email address by clicking on a verification link sent to your email.
 
-![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/28745ba4-3af9-4c3a-a062-8c563feffe0e)
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/97c7eaf3-8ca2-48a4-93f0-1db61473e3ed)
+
+---
