@@ -38,6 +38,8 @@ By running this command, you are starting a Docker container and exposing its ap
 
 ><br>![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/2f2ef758-e04d-4b41-89bc-c28c9602f68c)
 
+---
+
 ### Size of the docker image is 894 mb to reduce the size, we changing the code in ```Dockerfile```.
 ```Dockerfile
 FROM golang:latest AS builder
