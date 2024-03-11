@@ -24,6 +24,8 @@ Run the commands
  `go build hello.go`
  `.\hello.exe `
 
+![Screenshot 2024-03-10 101556](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/651f1899-d325-4099-bc0d-bb22f5283a02)
+---
 ### Call code in an external package
 #### Making printed message with a function from an external module.
 
@@ -45,6 +47,10 @@ Run the Commands in terminal
 ```go mod init hello```
 ```go mod tidy```
 
+![Screenshot 2024-03-10 103914](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/36ac2224-59ef-4630-ad85-a117b77cf0fd)
+![Screenshot 2024-03-10 103926](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/dc938747-6142-4c20-940e-c37d332f3711)
+---
+
 ### Creating a Go module
 
 1. Open a command prompt and cd to home directory.
@@ -63,10 +69,13 @@ func Hello(name string) string {
     return message
 }
 ```
+---
 ### Calling code from another module
 
 1. Create a hello directory for Go module source code.
 2. Enable dependency tracking for the code going to write by using the command ``` go mod init example.com/hello```.
+![Screenshot 2024-03-10 112333](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/df66a3f3-9143-4150-96ef-f58df948d34d)
+
 3. In the hello directory, create a file in which to write the code and call it hello.go.
 4. Write code to call the Hello function, then print the function's return value.
 ```go 
@@ -88,4 +97,5 @@ func main() {
    From the command prompt in the hello directory, run the following command:
    ```go mod edit -replace example.com/greetings=../greetings``` ```go mod tidy```<br>
 6. At the command prompt in the hello directory, run the code to confirm that it works.```go run .```
->Output: Hi, ThanaPranesh. Welcome!
+>    Output: Hi, ThanaPranesh. Welcome!
+---
