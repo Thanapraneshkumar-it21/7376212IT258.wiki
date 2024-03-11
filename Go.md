@@ -45,3 +45,47 @@ Run the Commands in terminal
 ```go mod init hello```
 ```go mod tidy```
 
+### Creating a Go module
+
+1. Open a command prompt and cd to home directory.
+2. Create a greetings directory for Go module source code.
+3. Starting module using the command ```go mod init example.com/greetings```.<br>
+Run the go mod init command, giving the module path -- here, use example.com/greetings. If you publish a module, this must be a path from which the module can be downloaded by Go tools. That would be your code's repository.
+4. Create a file in which to write your code and call it _greetings.go_. Paste the following code into your greetings.go file and save the file.
+package greetings.
+```go
+import "fmt"
+
+// Hello returns a greeting for the named person.
+func Hello(name string) string {
+    // Return a greeting that embeds the name in a message.
+    message := fmt.Sprintf("Hi, %v. Welcome!", name)
+    return message
+}
+```
+### Calling code from another module
+
+1. Create a hello directory for Go module source code.
+2. Enable dependency tracking for the code going to write by using the command ``` go mod init example.com/hello```.
+3. In the hello directory, create a file in which to write the code and call it hello.go.
+4. Write code to call the Hello function, then print the function's return value.
+```go 
+package main
+
+import (
+    "fmt"
+
+    "example.com/greetings"
+)
+
+func main() {
+    // Get a greeting message and print it.
+    message := greetings.Hello("ThanaPranesh")
+    fmt.Println(message)
+}
+```
+5. Edit the example.com/hello module to use your local example.com/greetings<br>
+   From the command prompt in the hello directory, run the following command:
+   ```go mod edit -replace example.com/greetings=../greetings``` ```go mod tidy```<br>
+6. At the command prompt in the hello directory, run the code to confirm that it works.```go run .```
+>Output: Hi, ThanaPranesh. Welcome!
