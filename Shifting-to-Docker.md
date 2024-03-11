@@ -38,7 +38,7 @@ By running this command, you are starting a Docker container and exposing its ap
 
 ><br>![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/2f2ef758-e04d-4b41-89bc-c28c9602f68c)
 
-#### Size of the docker image is_ 894 mb _to reduce the size, we changing the code in ```Dockerfile```.
+### Size of the docker image is 894 mb to reduce the size, we changing the code in ```Dockerfile```.
 ```Dockerfile
 FROM golang:latest AS builder
 WORKDIR /app
@@ -55,11 +55,32 @@ COPY --from=builder /hello_go_http /hello_go_http
 EXPOSE 8080
 ENTRYPOINT ["/hello_go_http"]
 ```
-Build the image ```docker build -t 7376212it258-multistage .```
+Build the image ```docker build -t 7376212it258-multistage .```<br>
 Check the images size Difference ```docker images```
 
 ![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/72cddd58-b5d1-473a-bc72-f01ce515085f)
 
+Now, the Size of image is 26.4 mb.
+
 ---
+
 ### Pushing the Docker image into Docker Hub
+
+1. Login into Docker Hub account ```docker login```
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/b94bca53-abf9-435f-aa05-f711a55d67f4)
+
+2. Execute the command to create a repository in docker Hub ```docker tag 7376212it258-multistage thanapraneshkumar/golang``` 
+* `docker tag` command to assign a new tag to a Docker image. 
+* This command allows you to give a more meaningful or descriptive name to an image, making it easier to identify and reference later. 
+* In case, you're tagging the image with the ID `7376212it258-multistage` as `thanapraneshkumar/golang`. 
+* This means that you're associating the image with the `thanapraneshkumar/golang` repository, allowing you to refer to it using that name. 
+* This can be useful when sharing or deploying Docker images.
+3. Push the Docker image to Docker Hub ```docker push thanapraneshkumar/golang``` 
+* This command allows you to upload your image to a repository, making it accessible to others or for deployment purposes. 
+* It's a great way to share the containerized applications with the Docker community.
+
+![image](https://github.com/Thanapraneshkumar-it21/7376212IT258/assets/95178437/c58b819f-a2be-42a6-af0f-68dbae23ac01)
+
+---
 
